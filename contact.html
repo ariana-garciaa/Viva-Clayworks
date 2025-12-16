@@ -9,169 +9,277 @@
 
 <!--STYLES-->
 
-</head>
-<body>
+<!--STYLES-->
+<link rel="stylesheet" type="text/css" href="normalize.css">
+<link rel="stylesheet" type="text/css" href="layout.css">
+<link rel="stylesheet" type="text/css" href="style.css">
 
-<!--needs logo-->
-<header> 
-	<a href="index.html"> <img src=""> </a>
+<!--FONT-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-	<nav> 
-		<ul>
-			<il> <a href="index.html">Home</a></il>
-			<il> <a href="about.html">About</a></il>
-			<il> <a href="class.html">Classes & Workshops</a></il>
-			<il> <a href="shop.html">Shop </a></il>
-			<il> <a href="contact.html">Contact </a></il>
-		</ul>
-	</nav>
-
+<!--NAVIGATION-->
+<header class="header-site">
+	<div class="container nav-bar">
+		<div class="row row-justify-between row-align-center">
+			<div class="col col-lg-4 col-sm-12">
+				<div class="header-flexbox"> 
+				<a href="index.html"> <img src="images/viva-logo.svg" class="logo" alt="Viva Claworks Home"> </a>
+				<h3 class="text-white">Viva Clayworks</h3>
+			</div>
+		</div> 
+		
+			<div class="col col-lg-5 col-sm-12">
+				<nav> 
+					<ul>
+						<li> <a href="index.html" class="header-style">Home</a></li>
+						<li> <a href="about.html" class="header-style">About</a></li>
+						<li> <a href="class.html" class="header-style">Classes & Workshops</a></li>
+						<li> <a href="shop.html" class="header-style">Shop </a></li>
+						<li> <a href="contact.html" class="header-style">Contact </a></li>
+					</ul>
+				</nav>
+			</div>
+		</div>
+	</div> 
 </header>
+
 
 <main>
 
 <section>
-	<div>
-		<h2>Contact</h2>
+	<div class="container">
+		<div class="row">
+			<div class="col col-lg-2 col-sm-12">
+				<h2>Contact</h2>
+			</div>
+		</div>
 	</div>
 </section>
 
-<section>
-	<div>
-		<h2>Get in Touch</h2>
-		<h3>Fill this form for a quicker response</h3>
+<section class="light-brown text-center">
+	<div class="container">
+		<div class="row">
+			<div class="col col-lg-12 col-sm-12 header-center">
+				<h2>Get in Touch</h2>
+				<h3 class="form-header-contact text-center">Fill this form for a quicker response</h3>
+			</div>
+		</div>
 
-		<!--this will be the actual form-->
-		<h4>Your Email</h4>
-		<h4>Your Name</h4>
-		<h4>Your Question</h4>
+		<!--FORM-->
+		<div class="row">
+			<div class="col col-lg-12 col-sm-12 form-centered">
+				<form class="newsletter-form">
+					
+					<div class="form-group">
+						<input type="text" name="fullName" placeholder="Full Name" class="input-field-contact">
+					</div>
 
-		<p>Submit</p>
+					<div class="form-group">
+						<input type="email" name="email" placeholder="Email" class="input-field-contact">
+					</div>
 
-	</div>
+					
+					<div class="form-group span-2">
+							<textarea name="question" placeholder="Question" class="input-field-question text-area"></textarea>
+					</div>
+					
+					<button class="button-long self-start" type="submit">Submit</button>
+
+					</form>
+				</div>	
+			</div>
+		</div>	
 </section>
 
+
+	
+
+<!--fix col-->
 <section>
-	<div>
-		<h3>Address</h3>
-		<h4>101125 81 Ave NW</h4>
-		<h4>Edmonton, AB</h4>
-		<h4>T6E 1W9</h4>
+	<div class="container">
+		<div class="row">
+			<div class="col col-lg-3 col-sm-12">
+				<h3>Address</h3>
+				<h4>101125 81 Ave NW</h4>
+				<h4>Edmonton, AB</h4>
+				<h4>T6E 1W9</h4>
+			</div>
+
+			<div class="col col-lg-3 col-sm-12">
+				<h3>Hours</h3>
+				<h4>Weekdays 9am-6pm</h4>
+				<h4>Weekends 10am-4pm</h4>
+			</div>
 
 
-		<h3>Hours</h3>
-		<h4>Weekdays 9am-6pm</h4>
-		<h4>Weekends 10am-4pm</h4>
+			<div class="col col-lg-3 col-sm-12">
+				<h3>Contacts</h3>
+				<h4>1-780-413-0118 </h4>
+				<h4>kj@vivaclayworks.com</h4>
+			</div>
 
-		<h3>Contacts</h3>
-		<h4>1-780-413-0118 </h4>
-		<h4>kj@vivaclayworks.com</h4>
 
-		<h3>Contacts</h3>
-		<h4>1-780-413-0118 </h4>
-		<h4>kj@vivaclayworks.com</h4>
+			<div class="col col-lg-3 col-sm-12 footer-subheading">
+				<h3>Socials</h3>
+				<ul>
+				
+					<li class=" contact-flex social-small-gap">
+						<img src="images/viva-contact-socials-1.svg" class="contact-socials">
+						<h4 class="socials">vivaclayworks </h4>
+					</li>
 
-		<h3>Socials</h3>
-		<h4>vivaclayworks</h4>
-		<h4>vivaclayworks</h4>
-		
-
+					<li class="contact-flex social-small-gap">
+						<img src="images/viva-contact-socials-2.svg" class="contact-socials">
+						<h4 class="socials">vivaclayworks</h4>
+				</li>
+			</div>
+		</div>
 	</div>
 </section>
 
 
 <!--LOCATION-->
-<section>
-	<div>
-		<h1>Location</h1>
-		<h3>Address</h3>
-		<h4>10125 81 Ave NW, Edmonton, AB </h4>
+<section class="location-section">
+	<div class="container">
+		<div class="row row-align-center">
+			<div class="col col-lg-4 col-sm-12 location-part">
+				<h2>Location</h2>
+				
+				<h3 class="less-space">Address</h3>
+				<h4>10125 81 Ave NW, Edmonton, AB </h4>
 
-		<h3>Hours</h3>
-			<p>Monday............................11am-7pm</p>
-			<p>Tuesday...........................11am-7pm</p>
-			<p>Wednesday......................11am-7pm</p>
-			<p>Thursday..........................11am-7pm</p>
-			<p>Friday...............................11am-7pm</p>
-			<p>Saturday...........................10am-4pm</p>
-			<p>Sunday.............................10am-4pm</p>
+				<h3 class="small-space">Hours</h3>
+				<ul class="hours-list">
+					<il>Monday............................11am-7pm</il>
+					<il>Tuesday...........................11am-7pm</il>
+					<il>Wednesday......................11am-7pm</il>
+					<il>Thursday..........................11am-7pm</il>
+					<il>Friday...............................11am-7pm</il>
+					<il>Saturday...........................10am-4pm</il>
+					<il>Sunday.............................10am-4pm</il>
+				</ul>
 
-		<h3>Contact</h3>
-			<h4>1-780-413-0118 </h4> 
-			<h4>kj@vivaclayworks.com</h4>
-
-		<img src="images/viva-location.jpg">
-
+				<h3 class="less-space">Contact</h3>
+					<h4>1-780-413-0118</h4> 
+					<h4>kj@vivaclayworks.com</h4><!--fix top spacing-->
+			</div>
+			
+			<div class="col col-lg-8 col-sm-12 location-img">
+				<img src="images/viva-location.jpg" alt="A picture of Viva Clayworks building exterior">
+			</div>
+		</div>
 	</div>
 </section>
 
-<!--needs logo-->
+<section class="seperating-sections"></section>
+
 <footer>
-	<div>
-		<a href="index.html"> <img src="">
-			<h1>Viva Clayworks</h1>
-				<h3>Spin With Viva</h3>
+	<div class="container">
+		<div class="row">
 
-	</div>
+			<!--LOGO-->
+			<div class="col col-lg-2 col-sm-12">
+				<a href="index.html"> <img src="images/viva-logo.svg"  alt="Viva Clayworks Home" class="footer-logo"></a>
+			</div>
+		</div>
 
-	<div>
-		<h3>About</h3>
-		<h4>Comapny</h4>
-		<h4>Values</h4>
-		<h4>Vision and Mission</h4>
+		<div class="row">
+			<div class="col col-lg-4 col-sm-12">
+				<h2 class="viva-footer-header">Viva Clayworks</h2>
+				<p class="viva-footr-sub">Spin With Viva</p>
+			</div>
+		</div><!--row ends-->
 
-			<h3>Classes</h3>
-			<h4>Classes</h4>
-			<h4>Workshops</h4>
+			<!--ABOUT-->
+			<div class="row">
+			<div class="col col-lg-3 col-sm-12 footer-subheading">
+				<ul>
+					<li> <a href="about.html" class="bg-type">About</li>
+					<li> <a href="about.html"class="sm-type">Company</li>
+					<li> <a href="about.html"class="sm-type">Values</li>
+					<li> <a href="about.html"class="sm-type">Vision & Mission</li>
+				</ul>
+			</div>
+	
+			<!--CLASSES-->
+			<div class="col col-lg-3 col-sm-12 footer-subheading">
+				<ul>
+					<li> <a href="class.html"class="bg-type">Classes</li>
+					<li> <a href="class.html"class="sm-type">Classes</li>
+					<li> <a href="class.html"class="sm-type">Workshops</li>
+				</ul>
+			</div>
 
-				<h3>Shop</h3>
-				<h4>Online Shop</h4>
-				<h4>Sale</h4>
-				
-					<!--INSERT ICONS-->
-					<h3>Contact</h3>
-					<img src="">
-					<h4>780-290-2065</h4>
-					<img src="">
-					<h4>viva@gmail.com</h4>	
+			<!--SHOP-->		
+			<div class="col col-lg-3  col-sm-12 footer-subheading">
+				<ul>
+					<li> <a href="shop.html"class="bg-type">Shop</li>
+					<li> <a href="shop.html"class="sm-type">Online Shop</li>
+					<li> <a href="shop.html"class="sm-type">Sale</li>
+					<li> <a href="shop.html"class="sm-type">Pop-Up Store</li>
+				</ul>
+			</div>
+			
+			<!--CONTACT-->			
+			<div class="col col-lg-3 col-sm-12 footer-subheading">
+				<ul>
+					<li> <a href="contact.html"class="bg-type">Contact</a></li>
 
-	</div>
+				<li class="contact-flex phone-small-gap">
+					<img src="images/viva-icon-1.svg" alt="Viva Clayworks Phone Number" class="footer-icons"><p class="sm-type">(780)-290-2065</p>
+				</li>
 
-<!--add line-->
-	<div>
-		<h5>Subscribe to our Newsletter</h5>
-		<h5>Email</h5> <h5>Submit</h5>
+				<li class="contact-flex email-small-gap">
+					<img src="images/viva-icon-2.svg" alt="Viva Clayworks Email Address" class="footer-icons"><p class="sm-type">viva@gmail.com</p>
+				</li>
+			</ul>	
+		</div>
 
-		<img src=""><!--insert social icons-->
+			<!--HOURS-->
+			<div class="col col-lg-4 col-sm-12 footer-subheading">
+				<ul>
+					<li> <a href="index.html" class="bg-type">Hours</li>
+					<li> <a href="index.html"class="sm-type">Weekdays 9am-6pm</li>
+					<li ><a href="index.html"class="sm-type">Weekends 10am-4pm</li>
+				</ul>	
+			</div>
 
-		<p>© 2025 VivaClayworks Private Policy Terms</p>
+		</div>
 		
-	</div>
+			<div class="footer-sep-line"></div>
+
+
+			<div class="row row-justify-between">
+				<div class="col col-lg-8 col-sm-12">
+				<p class="form-header">Subscribe to our Newsletter</p>
+					<form class="newlsetter-form">
+						<div class="input-group">
+							<input type="email" name="email" placeholder="Email"
+							class="input-field">
+								<button class="button-secondary" type="submit">Submit</button>
+							</div>
+						</form>
+					</div>
+				</div>
+						
+						
+				<div class="row row-justify-between footer-social-icons ">
+					<div class="col col-lg-2 col-sm-12">
+						<!--SOCIAL ICONS-->
+							<img src="images/viva-footer-icon-3.svg" alt="Viva Clayworks Instagram Account" class="social-icons"><!--insert social icons-->
+							<img src="images/viva-footer-icon-4.svg" alt="Viva Clayworks Facebook Account" class="social-icons"><!--insert social icons-->
+						</div>
+					</div>
+				</div>
+
+		<div class="row row-justify-between footer-copyright">
+			<div class=" col col-lg-6 col-sm-12">
+				<p class="copyright">© 2025 VivaClayworks Private Policy Terms</p>
+			</div>
+		</div>
 </footer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
